@@ -1,5 +1,13 @@
-remote_theme: pages-themes/modernist@v0.2.0
-plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
-title: 我的博客
-description: 啥都会一点
+title: Glimjoe
+description: 工程师的笔记本 —— 关于软件、系统,和一些零碎观察
+
+nav:
+  - label: Index
+    href: /index.html
+    key: index
+  - label: Writing
+    href: /writing.html
+    key: writing
+  - label: About
+    href: /about.html
+    key: about

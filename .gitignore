@@ -1,0 +1,17 @@
+# Claude Code / tooling local state — never push
+.claude/
+.agents/
+skills-lock.json
+
+# Jekyll output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
