@@ -52,8 +52,14 @@ nav_key: index
 <section class="section writing-callout" aria-labelledby="writing-title">
   <div>
     <p class="eyebrow">WRITING</p>
-    <h2 id="writing-title">写下来，是另一种验证。</h2>
-    <p>这里会整理 AI 工程、软件质量和系统实践中的判断与经验。宁可更新慢一点，也希望每篇内容足够准确。</p>
+    {% assign latest_post = site.posts.first %}
+    {% if latest_post %}
+      <h2 id="writing-title"><a href="{{ latest_post.url | relative_url }}">{{ latest_post.title }}</a></h2>
+      <p>{{ latest_post.description }}</p>
+    {% else %}
+      <h2 id="writing-title">写下来，是另一种验证。</h2>
+      <p>这里会整理 AI 工程、软件质量和系统实践中的判断与经验。</p>
+    {% endif %}
   </div>
-  <a class="text-link" href="{{ '/writing.html' | relative_url }}">查看写作计划 →</a>
+  <a class="text-link" href="{{ '/writing.html' | relative_url }}">查看全部文章 →</a>
 </section>

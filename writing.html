@@ -8,37 +8,22 @@ nav_key: writing
 <header class="page-head">
   <p class="eyebrow">WRITING</p>
   <h1>把经验写成<br>可以复用的方法。</h1>
-  <p class="page-head__intro">文章正在重新整理。在完整内容发布之前，这里先保留接下来会持续展开的三个方向。</p>
+  <p class="page-head__intro">关于 AI 工程、软件质量和系统实践的长期笔记。更新不一定快，但会尽量写得准确、清楚、有用。</p>
 </header>
 
-<section class="section" aria-labelledby="topics-title">
+<section class="section" aria-labelledby="articles-title">
   <div class="section-heading">
-    <h2 id="topics-title">写作方向</h2>
+    <h2 id="articles-title">全部文章</h2>
   </div>
-  <ul class="topic-list">
+  <ul class="article-index">
+    {% for post in site.posts %}
     <li>
-      <span class="topic-list__meta">AI ENGINEERING</span>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
       <div>
-        <h2>Agent 不只需要聪明，还需要可控</h2>
-        <p>从模型能力、工具调用到运行时边界，讨论 AI 应用真正进入生产环境时遇到的问题。</p>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        <p>{{ post.description }}</p>
       </div>
-      <span class="topic-list__state">整理中</span>
     </li>
-    <li>
-      <span class="topic-list__meta">EVALUATION</span>
-      <div>
-        <h2>把“感觉不错”变成可以验证</h2>
-        <p>记录评测集、质量门禁和证据链的设计方法，也诚实讨论指标不能回答的问题。</p>
-      </div>
-      <span class="topic-list__state">整理中</span>
-    </li>
-    <li>
-      <span class="topic-list__meta">SYSTEMS</span>
-      <div>
-        <h2>可靠系统往往没有那么戏剧化</h2>
-        <p>关于调试、可观测性、自动化和简单设计：少一点魔法，多一点可解释性。</p>
-      </div>
-      <span class="topic-list__state">整理中</span>
-    </li>
+    {% endfor %}
   </ul>
 </section>
