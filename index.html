@@ -1,48 +1,59 @@
 ---
 layout: default
-title: Glimjoe · 工程师的笔记本
-description: 软件、系统和一些零碎观察。一个工程师的个人站点。
+title: Glimjoe · AI 工程与可靠系统
+description: 测试开发出身，专注 AI 工程、Agent 评测与可靠系统。
 nav_key: index
-plate: Plate 01 / 04
-letterhead: Field Notes · 夏 2026
 ---
 
 <section class="hero">
-  <h1 class="hero__name">Glim<em>joe</em></h1>
-  <p class="hero__tag">工程师的笔记本 —— 关于软件、系统,和一些零碎观察。</p>
-</section>
-
-<section>
-  <div class="section-head"><span class="eyebrow">Now · 夏 2026</span></div>
-  <p class="now">
-    最近在搭一套给 agent 跑的评测集 —— 想把"看起来灵光一现"的回答,落到可以反复跑、可以对比的指标上。
-    这周学乖了,没在盛夏给月季剪枝。
+  <p class="eyebrow">AI ENGINEERING · QUALITY · SYSTEMS</p>
+  <h1>把复杂的问题，<br>变成可验证的答案。</h1>
+  <p class="hero__intro">
+    我是 Glimjoe，测试开发出身，现在专注 AI 工程与 Agent 评测。
+    我关心模型如何真正进入工程系统，以及怎样让结果可靠、可复现、可持续改进。
   </p>
+  <div class="hero__actions">
+    <a class="button" href="{{ '/about.html' | relative_url }}">了解更多</a>
+    <a class="text-link" href="https://github.com/glimjoe">查看 GitHub →</a>
+  </div>
 </section>
 
-<section>
-  <div class="section-head"><span class="eyebrow">Latest</span></div>
-  <ul class="posts">
-    <li>
-      <time datetime="2026-04-12">12 Apr</time>
-      <a href="#">
-        <h3>为什么基础设施应该无聊一点</h3>
-        <span class="excerpt">生产环境最可靠的系统,往往是那个你不再试图让它变聪明的系统。</span>
-      </a>
-    </li>
-    <li>
-      <time datetime="2026-02-28">28 Feb</time>
-      <a href="#">
-        <h3>晚冬阅读清单</h3>
-        <span class="excerpt">八篇关于共识的论文,三篇关于手艺的散文,和一本我总读不完的小说。</span>
-      </a>
-    </li>
-    <li>
-      <time datetime="2026-01-15">15 Jan</time>
-      <a href="#">
-        <h3>把 commit message 写好的几个习惯</h3>
-        <span class="excerpt">提交信息是给未来某位完全失忆的陌生人留的便条。</span>
-      </a>
-    </li>
-  </ul>
+<div class="status-line">
+  <strong>现在关注</strong>
+  <span>Agent 评测体系、工具协议、AI 辅助研发，以及可靠的软件交付。</span>
+</div>
+
+<section class="section" aria-labelledby="focus-title">
+  <div class="section-heading">
+    <p class="eyebrow">FOCUS</p>
+    <h2 id="focus-title">我在做什么</h2>
+    <p>不追逐每一个新名词，更关心一项技术能否在真实约束下稳定工作。</p>
+  </div>
+
+  <div class="focus-grid">
+    <article class="focus-item">
+      <span class="focus-item__number">01</span>
+      <h3>AI 工程</h3>
+      <p>围绕模型、工具与工作流构建可落地的应用，让能力进入实际研发过程。</p>
+    </article>
+    <article class="focus-item">
+      <span class="focus-item__number">02</span>
+      <h3>质量与评测</h3>
+      <p>把主观感受拆成可以运行、比较和复现的指标，持续验证系统边界。</p>
+    </article>
+    <article class="focus-item">
+      <span class="focus-item__number">03</span>
+      <h3>系统实践</h3>
+      <p>关注稳定性、可观测性和简单设计，也记录那些真正解决问题的方法。</p>
+    </article>
+  </div>
+</section>
+
+<section class="section writing-callout" aria-labelledby="writing-title">
+  <div>
+    <p class="eyebrow">WRITING</p>
+    <h2 id="writing-title">写下来，是另一种验证。</h2>
+    <p>这里会整理 AI 工程、软件质量和系统实践中的判断与经验。宁可更新慢一点，也希望每篇内容足够准确。</p>
+  </div>
+  <a class="text-link" href="{{ '/writing.html' | relative_url }}">查看写作计划 →</a>
 </section>

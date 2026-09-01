@@ -1,13 +1,14 @@
 title: Glimjoe
-description: 工程师的笔记本 —— 关于软件、系统,和一些零碎观察
+description: 测试开发出身，专注 AI 工程、Agent 评测与可靠系统。
+url: https://glimjoe.github.io
 
 nav:
-  - label: Index
-    href: /index.html
+  - label: 首页
+    href: /
     key: index
-  - label: Writing
+  - label: 写作
     href: /writing.html
     key: writing
-  - label: About
+  - label: 关于
     href: /about.html
     key: about
